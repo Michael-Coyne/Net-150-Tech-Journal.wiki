@@ -1,0 +1,1 @@
+Like with a previous lab, I found that sorting the broadcasts by protocol type made it much easier to find the ARP and ICMP protocols
