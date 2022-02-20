@@ -1,0 +1,2 @@
+
+in order to set the gateway address on a workstation is by clicking on the workstations, clicking on config, then clicking on settings where there is an area to set the gateway ip address. To enter simulation mode in packet tracer you click on the "simulation" button in the bottom right corner of the screen and you can use arrows to go back or forward in the simulation. To set the types of packets you see in simulation mode, you must click the "edit filters" button in simulation mode and check off all of the types of packets that you want displayed. 
