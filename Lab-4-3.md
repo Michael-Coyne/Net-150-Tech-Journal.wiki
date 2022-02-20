@@ -1,0 +1,1 @@
+In this lab simulation mode was used to view a packet being sent from a host to a web server. To save router settings, click on the router, click on config, go to settings and under NVRAM click "save". A useful thing in simulation mode is being able to filter the types of packets that you are able to see.
