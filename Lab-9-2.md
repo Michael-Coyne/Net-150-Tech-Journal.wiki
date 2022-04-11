@@ -1,0 +1,1 @@
+to set up the static routes on the edge routers, the ip's of each edge router must be connected with each other through the CLI like in the previous lab. I did not run into many issues in this lab, although I would say the part that I had the most difficulty with was the subnetting
