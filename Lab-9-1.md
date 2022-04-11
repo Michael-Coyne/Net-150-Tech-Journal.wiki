@@ -1,0 +1,1 @@
+In this lab I set up static routes on the routers in packet tracer. To do this I went into the cli tab of the routers, typed enable, then config, and then entered the ip addresses of the other routers to set the static routes. to set the routes in the CLI, you type "ip route (ip of other router) (ip of subnet mask) (ip of incoming port) 
